@@ -1,0 +1,19 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Winícius Cota"
+            }
+        ],
+        "Category": "Finance",
+        "Description": "Crypto, stock and currency tiles with sparklines, alerts and holdings (Yahoo Finance)",
+        "Icon": "view-statistics",
+        "Id": "io.github.winiciuscota.markettiles",
+        "License": "GPL-3.0-or-later",
+        "Name": "Market Tiles",
+        "Version": "1.0.0",
+        "Website": "https://github.com/winiciuscota/plasma-market-tiles"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "KPackageStructure": "Plasma/Applet"
+}

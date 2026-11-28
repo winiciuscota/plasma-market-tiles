@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0 http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+    <kcfgfile name=""/>
+    <group name="General">
+        <entry name="symbols" type="String">
+            <default>USD-BRL | USD/BRL
+EUR-BRL | EUR/BRL
+BTC-USD | BTC/USD
+ETH-USD | ETH/USD
+VOO
+^GSPC | S&amp;P 500
+^NDX | Nasdaq-100
+^BVSP | Ibovespa
+GC=F | Gold
+BZ=F | Brent</default>
+        </entry>
+        <entry name="refreshInterval" type="Int"><default>60</default></entry>
+        <entry name="range" type="String"><default>1d</default></entry>
+        <entry name="columns" type="Int"><default>1</default></entry>
+        <entry name="showSparkline" type="Bool"><default>true</default></entry>
+        <entry name="showChange" type="Bool"><default>true</default></entry>
+        <entry name="tileOpacity" type="Int"><default>85</default></entry>
+        <entry name="fontScale" type="Int"><default>100</default></entry>
+        <entry name="altCurrency" type="String"><default>BRL</default></entry>
+        <entry name="showRangeBar" type="Bool"><default>true</default></entry>
+        <entry name="showRangeSelector" type="Bool"><default>true</default></entry>
+        <entry name="showIndicators" type="Bool"><default>true</default></entry>
+        <!-- fixed size hint: Plasma resizes desktop applets to their preferred size on shell start,
+             so a content-derived hint undid manual resizing -->
+        <entry name="widgetWidth" type="Int"><default>304</default></entry>
+        <entry name="widgetHeight" type="Int"><default>576</default></entry>
+    </group>
+</kcfg>
